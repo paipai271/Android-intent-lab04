@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">test4</string>
+    <string name="entry_title">实验四 Android Intent</string>
+    <string name="entry_btn_picker">实验一：图片选择与预览</string>
+    <string name="entry_btn_toolbox">实验二：Intent 工具箱</string>
+
+    <string name="picker_title">图片选择</string>
+    <string name="picker_hint">暂无图片</string>
+    <string name="picker_btn">选择图片</string>
+    <string name="picker_btn_again">重新选择</string>
+
+    <string name="toolbox_title">Intent 工具箱</string>
+    <string name="btn_web">打开网页</string>
+    <string name="btn_dial">打开拨号界面</string>
+    <string name="btn_sms">编辑短信</string>
+    <string name="btn_map">打开地图</string>
+    <string name="btn_mail">编辑邮件</string>
+    <string name="btn_share">分享文本</string>
+    <string name="btn_settings">打开系统设置</string>
+    <string name="toast_no_app">没有可处理该操作的应用</string>
+</resources>
